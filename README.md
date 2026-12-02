@@ -24,7 +24,7 @@ reviews was assembled through excel sheets.
 
 | | |
 |---|---|
-| **10 → 3 days** | preparation time for the quarterly results presentation to the sales teams |
+| **5 → 2 days** | preparation time for the quarterly results presentation to the sales teams |
 | **−50%** | missing values in key CRM fields after the data-quality audit went live |
 | **CRM redesign** | the analysis exposed gaps in how products and customer plants were recorded; the CRM data model was changed (product assignments, plant attributes) so sales gaps could be analysed by product and asset |
 | **Process changes** | reports were used by Sales Operations to monitor KPIs and fine-tune sales processes |
